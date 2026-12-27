@@ -20,12 +20,12 @@
 
 ```text
 ┌───────────────────────────────────────────┐
-│  PLAYER:  JOAO                             │
-│  CLASS:   DEVELOPER                        │
-│  REGION:  GITHUB                           │
-│  STATUS:  EXPLORING NEW TECHNOLOGIES       │
+│  PLAYER:  JOAO                            │
+│  CLASS:   DEVELOPER                       │
+│  REGION:  GITHUB                          │
+│  STATUS:  EXPLORING NEW TECHNOLOGIES      │
 │                                           │
-│  ▶ BUILD   ▶ LEARN   ▶ EXPLORE             │
+│  ▶ BUILD   ▶ LEARN   ▶ EXPLORE            │
 └───────────────────────────────────────────┘
 ```
 
@@ -42,11 +42,9 @@
 ## 🏅 GYM BADGES · GITHUB STATS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joaofaria&show_icons=true&hide_border=true&bg_color=0d1117&title_color=55d5a3&text_color=c9d1d9&icon_color=ef5350" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaofaria&layout=compact&hide_border=true&bg_color=0d1117&title_color=55d5a3&text_color=c9d1d9" alt="Most used languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 </div>
-
-> Stats are provided by a community service and may be temporarily unavailable due to rate limits.
 
 ## 🗺️ QUEST LOG
 
